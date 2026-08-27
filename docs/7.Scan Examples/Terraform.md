@@ -107,6 +107,10 @@ export TF_REGISTRY_TOKEN=xxxxxx
 checkov -d . --download-external-modules true
 ```
 
+## GCP Cloud Storage US location
+
+To require Cloud Storage buckets in the United States or the US multi-region, see [GCP Cloud Storage US location](GCP%20Cloud%20Storage%20US%20location.md) (`CKV_GCP_130`).
+
 ## GCP Cloud KMS
 
 To require hardware-backed customer-managed keys, see [GCP Cloud KMS hardware-backed keys](GCP%20Cloud%20KMS.md) (`CKV_GCP_129`).
